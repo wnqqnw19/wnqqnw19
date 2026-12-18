@@ -1,4 +1,4 @@
-<img src="./banner.png" width="100%" alt="wnqqnw19 · Full Stack, Blockchain and AI Engineer">
+<img src="./banner.gif" width="100%" alt="wnqqnw19 · Full Stack, Blockchain and AI Engineer">
 
 ## Hi, I’m Adam👋
 
