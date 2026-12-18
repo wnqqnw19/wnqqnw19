@@ -1,6 +1,6 @@
 <img src="./banner.png" width="100%" alt="wnqqnw19 · Full Stack, Blockchain and AI Engineer">
 
-## Hi, I’m Adam Brodigan 👋
+## Hi, I’m Adam👋
 
 I’m a senior full-stack engineer. I help founders build the first version of a product and help engineering teams make it reliable enough to run every day.
 
