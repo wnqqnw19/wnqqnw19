@@ -26,7 +26,6 @@ If you approve a social post and an AI agent edits it a second later, should the
 My answer is no. I’d tie approval to the exact draft you reviewed. If the text, destination, or scheduled time changes, the app should show you the difference and ask again.
 
 **Follow me on GitHub** if you’re interested in how I approach AI permissions, background jobs, and blockchain tools. 
-You can start with my [Discord bot for on-chain activity](https://github.com/wnqqnw19/Discord-Bot) or [ERC-20 deposit project](https://github.com/wnqqnw19/DeFi-Project).
 
 ### Tools I use
 
